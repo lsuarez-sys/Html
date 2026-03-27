@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<style>
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: Arial, sans-serif;
+  background: #fdfefe;
+  color: #333;
+  line-height: 1.6; /* Added for better readability */
+}
+
+/* Header */
+.header {
+  background: #dcedc8; 
+  padding: 15px 20px;
+  width: 100%;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.logo {
+  font-weight: bold;
+  color: #4e6e5d;
+  font-size: 1.2rem;
+}
+
+.nav a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: #4e6e5d;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.nav a:hover {
+  color: #2e7d32;
+}
+
+/* Hero */
+.hero {
+  background: #e3f2fd; 
+  text-align: center;
+  padding: 80px 20px; /* Increased padding */
+}
+
+.hero h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  color: #555;
+  font-size: 1.1rem;
+}
+
+/* About */
+.about {
+  background: #fce4ec; 
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.about-content {
+  max-width: 800px;
+  margin: auto;
+}
+
+.about h2 {
+  margin-bottom: 15px;
+}
+
+/* Gallery */
+.gallery {
+  padding: 60px 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.gallery h2 {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+/* Grid */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+/* CARD STYLE */
+.card {
+  padding: 30px 20px;
+  border-radius: 15px;
+  text-align: center;
+  font-weight: bold;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  transition: 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* COLOR PALETTE */
+.card1 { background: #fff3e0; } 
+.card2 { background: #e1f5fe; } 
+.card3 { background: #f3e5f5; } 
+.card4 { background: #e8f5e9; } 
+
+.card p {
+  font-weight: normal;
+  font-size: 14px;
+  margin-top: 10px;
+  color: #666;
+}
+
+/* Footer */
+.footer {
+  background: #f8bbd0;
+  text-align: center;
+  padding: 25px;
+  color: #fff;
+  margin-top: 40px;
+}
+
+/* Responsive Breakpoints */
+@media (min-width: 600px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(4, 1fr); /* 4 columns on desktop looks better */
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Header -->
+<header class="header">
+  <div class="header-container">
+    <div class="logo">My Webpage</div>
+    <nav class="nav">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Gallery</a>
+      <a href="#">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+  <h1>Hola, I'm Lara</h1>
+  <p>An IS student learning web development</p>
+</section>
+
+<!-- About -->
+<section class="about">
+  <div class="about-content">
+    <h2>About Me</h2>
+    <p>
+     I express myself as a simple girl, a jolly and friendly person with a big heart. 
+    </p>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery">
+  <h2>My Gallery</h2>
+  <div class="grid">
+
+    <div class="card card1">
+      Capturing Moments
+      <p>Scenes that inspired me with my favorite people</p>
+    </div>
+
+    <div class="card card2">
+      My Loving Fam
+      <p>Special memories with loved ones</p>
+    </div>
+
+    <div class="card card3">
+      The Scenery 
+      <p>Simple moments captured in nature</p>
+    </div>
+
+    <div class="card card4">
+      My Friends
+      <p>My unexpected, wonderful friends</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <p>© 2026 My Portfolio | Lara Suarez</p>
+</footer>
+
+</body>
+</html>
+
